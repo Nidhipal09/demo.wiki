@@ -64,5 +64,110 @@ SELECT order_id FROM order_header;
 </td>
 
 </tr>
+
+<tr>
+<td rowspan="4">
+
+**UpdateAttribute**
+</td>
+<td>Updates the attributes of a FlowFile with user-defined properties.</td>
+<td>
+
+[UpdateAttribute Documentation](https://nifi.apache.org/docs/nifi-docs/components/org.apache.nifi/nifi-standard-nar/1.23.2/org.apache.nifi.processors.standard.UpdateAttribute/index.html)
+</td>
+<td>
+
+</td>
+<td>Attribute Name 1</td>
+<td>The name of the first attribute to update.</td>
+<td>Specify the desired value for this attribute.</td>
+</tr>
+<tr>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>Attribute Name 2</td>
+<td>The name of the second attribute to update.</td>
+<td>Specify the desired value for this attribute.</td>
+</tr>
+<tr>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+
+</tr>
+<tr>
+<td rowspan="4">
+
+**ListSftp**
+</td>
+<td>Lists files and directories from an SFTP server.</td>
+<td>
+
+[ListSftp Documentation](https://nifi.apache.org/docs/nifi-docs/components/org.apache.nifi/nifi-standard-nar/1.23.2/org.apache.nifi.processors.standard.ListSftp/index.html)
+</td>
+<td>
+
+</td>
+<td>SFTP Hostname</td>
+<td>The hostname or IP address of the SFTP server.</td>
+<td>Specify the SFTP server's hostname or IP address.</td>
+</tr>
+<tr>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>SFTP Port</td>
+<td>The port number for the SFTP server (default is 22).</td>
+<td>Specify the SFTP server's port number if it's different from the default.</td>
+</tr>
+<tr>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>SFTP Username</td>
+<td>The username for authenticating to the SFTP server.</td>
+<td>Specify the SFTP username for authentication.</td>
+</tr>
+<tr>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>
+
+</td>
+<td>SFTP Password</td>
+<td>The password for authenticating to the SFTP server.</td>
+<td>Specify the SFTP password for authentication.</td>
+</tr>
+</table>
+
 </table>
 
